@@ -35,14 +35,12 @@
     "authentication": "The password for your email address. Turn on “My outgoing server requires authentication”.",
     "notes": [
         "Optimum recommends IMAP if you read email on more than one device.",
-        "No first-party server settings found in the supplied source review. The cited webmail guide concerns added mail accounts, not Optimum's own incoming/outgoing servers. Retained historical values are unverified; do not generate configurations."
+        "Settings checked against Optimum’s FAQ “Can I access my Optimum or Suddenlink email using an email client?” on 1 December 2026: IMAP mail.optimum.net 993, POP mail.optimum.net 995, SMTP mail.optimum.net 465, all SSL. The FAQ is rendered by JavaScript, so a plain HTTP fetch does not show the values."
     ],
     "undocumented": [],
     "sources": [
-        "https://www.optimum.net/FAQ/#/answers/a_id/216",
-        "https://myemail.optimum.net/webmail/help/richui-English/Ux%20Suite%20Online%20Help/Settings/Mail%20options/Accounts/Setting%20up%20your%20mail%20accounts.htm"
+        "https://www.optimum.net/FAQ/#/answers/a_id/216"
     ],
     "guide": "https://emails.help/optimum-email/server-settings",
-    "verified": "2026-10-29",
-    "settings_unverified": true
+    "verified": "2026-12-01"
 }
