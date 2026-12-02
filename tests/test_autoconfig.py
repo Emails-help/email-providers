@@ -153,11 +153,10 @@ class AutoconfigTests(unittest.TestCase):
         self.assertNotIn('apple/netzero.mobileconfig', self.files)
 
     def test_unverified_settings_are_never_emitted(self):
+        # Optimum and Suddenlink were re-verified on 2026-12-01 and are emitted again.
         for slug in ('optimum', 'suddenlink'):
-            self.assertIs(self.by_slug[slug]['settings_unverified'], True)
-            self.assertNotIn(f'thunderbird/{slug}.xml', self.files)
-            self.assertNotIn(f'apple/{slug}.mobileconfig', self.files)
-            self.assertIn(f'- `{slug}`: no first-party server settings found.', self.files['SKIPPED.md'].decode())
+            self.assertNotIn('settings_unverified', self.by_slug[slug])
+            self.assertIn(f'thunderbird/{slug}.xml', self.files)
         p = copy.deepcopy(self.by_slug['aol'])
         p['settings_unverified'] = True
         self.assertEqual(json.loads(generate([p], self.version)['index.json'])['aol'], [])

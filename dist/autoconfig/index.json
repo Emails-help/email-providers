@@ -51,7 +51,10 @@
   ],
   "microsoft-365": [],
   "netzero": [],
-  "optimum": [],
+  "optimum": [
+    "thunderbird/optimum.xml",
+    "apple/optimum.mobileconfig"
+  ],
   "outlook": [
     "thunderbird/outlook.xml"
   ],
@@ -59,7 +62,10 @@
   "spectrum-brighthouse": [],
   "spectrum-charter": [],
   "spectrum-twc": [],
-  "suddenlink": [],
+  "suddenlink": [
+    "thunderbird/suddenlink.xml",
+    "apple/suddenlink.mobileconfig"
+  ],
   "tuta": [],
   "verizon": [
     "thunderbird/verizon.xml",
