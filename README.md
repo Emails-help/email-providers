@@ -1,5 +1,7 @@
 # Email provider settings
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24760735.svg)](https://doi.org/10.5281/zenodo.24760735) [![Hugging Face](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-dataset-yellow)](https://huggingface.co/datasets/emailshelp/email-provider-settings)
+
 The open, verified dataset of how to connect to the world's email providers — IMAP, POP3 and SMTP — with every value cited to the provider's own documentation and dated.
 
 ```
@@ -101,6 +103,14 @@ These files are generated from the provider dataset, not a live connection or in
 `auth_methods` is a required structured field: a non-empty, duplicate-free list of `password`, `app-password` and/or `oauth2`, or `null` when the authentication evidence is unclear, absent or not applicable. The original `authentication` text and cited first-party sources remain the evidence. Autoconfig reads only the structured methods, preferring OAuth2 when available and omitting Apple profiles if OAuth2 is the only method. Unknown methods are never inferred from the prose.
 
 The full field list is in [`schema/provider.schema.json`](schema/provider.schema.json).
+
+## Cite
+
+Archived on Zenodo with a DOI that always resolves to the latest version:
+
+> Emails.help. *Email Provider Server Settings (IMAP, POP3, SMTP): verified and cited.* Zenodo. https://doi.org/10.5281/zenodo.24760735
+
+Also available as a [Hugging Face dataset](https://huggingface.co/datasets/emailshelp/email-provider-settings) (CSV and JSON).
 
 ## Contributing
 
