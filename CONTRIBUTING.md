@@ -36,13 +36,17 @@ python3 scripts/validate.py
 
 `security` is one of `"ssl"`, `"starttls"`, `"none"` or `null`.
 
-## The three things that get a pull request sent back
+## What gets a pull request sent back
 
 **A value with no source.** If `sources` does not contain the page the setting came from, it cannot be verified, and an unverifiable setting is exactly what this dataset exists not to be. Marketing pages, forum posts and third-party "how-to"s are not the provider's documentation.
 
 **A guess dressed as a fact.** If the provider publishes a server but does not state its encryption, set `security` to `null` and add the field to `undocumented` — for example `"undocumented": ["smtp_security"]`. Do **not** infer it from the port, from how the server happens to answer, or from what "usually" means. A reader cannot tell a wrong value from a right one; `null` they can.
 
 **A date that is not real.** `verified` is the day you actually opened the source and confirmed the values, not today's date by default. If you did not check it, leave the entry's existing date alone.
+
+Every provider needs a date; CI rejects an entry whose `verified` is empty, because an undated entry has never been checked.
+
+**A combined file that disagrees.** `dist/email-providers.json` must contain exactly the providers in `providers/`, with the same values and the right `count`. If you change a provider file, make the same change there; CI compares the two.
 
 ## Providers with no client access
 

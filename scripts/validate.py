@@ -92,6 +92,47 @@ def check(path: pathlib.Path) -> list[str]:
         if security is None and f"{kind}_security" not in undocumented and data.get("client_access", True):
             problems.append(f"{path.name}: {kind} security is null but '{kind}_security' is not listed in `undocumented` — declare the gap")
 
+    # 5. A dataset that says every value is dated has to date every value.
+    #    The date records when the values were last checked against
+    #    `sources`; a provider with no date has never been checked.
+    if not data.get("verified"):
+        problems.append(f"{path.name}: `verified` is empty — check the values against `sources` and record the date")
+
+    return problems
+
+
+def check_combined(files: list[pathlib.Path]) -> list[str]:
+    """The combined file is what most consumers read, so it must say exactly
+    what the per-provider files say: same providers, same values, right count."""
+    path = ROOT / "dist" / "email-providers.json"
+    try:
+        combined = json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, ValueError) as exc:
+        return [f"dist/email-providers.json: cannot be read ({exc})"]
+
+    problems: list[str] = []
+    rows = combined.get("providers")
+    if not isinstance(rows, list):
+        return ["dist/email-providers.json: `providers` must be a list"]
+
+    by_slug = {row.get("slug"): row for row in rows if isinstance(row, dict)}
+    if len(by_slug) != len(rows):
+        problems.append("dist/email-providers.json: duplicate or malformed provider entries")
+    if combined.get("count") != len(rows):
+        problems.append(f"dist/email-providers.json: `count` is {combined.get('count')} but it lists {len(rows)} providers")
+
+    for file in files:
+        try:
+            data = json.loads(file.read_text(encoding="utf-8"))
+        except ValueError:
+            continue  # already reported by check()
+        slug = data.get("slug")
+        if slug not in by_slug:
+            problems.append(f"dist/email-providers.json: missing {slug} (from {file.name})")
+        elif by_slug.pop(slug) != data:
+            problems.append(f"dist/email-providers.json: {slug} differs from {file.name}")
+    for slug in sorted(by_slug, key=str):
+        problems.append(f"dist/email-providers.json: {slug} has no file under providers/")
     return problems
 
 
@@ -104,6 +145,7 @@ def main() -> int:
     problems: list[str] = []
     for path in files:
         problems.extend(check(path))
+    problems.extend(check_combined(files))
 
     if problems:
         print(f"✗ {len(problems)} problem(s) in {len(files)} file(s):\n")
