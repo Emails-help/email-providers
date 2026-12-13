@@ -1,0 +1,44 @@
+{
+    "slug": "eastlink",
+    "name": "Eastlink Mail",
+    "domains": [
+        "eastlink.ca"
+    ],
+    "mx_patterns": [],
+    "client_access": true,
+    "incoming": {
+        "imap": {
+            "host": "mail.eastlink.ca",
+            "port": 993,
+            "security": "ssl",
+            "security_documented": true
+        },
+        "pop3": {
+            "host": "mail.eastlink.ca",
+            "port": 995,
+            "security": "ssl",
+            "security_documented": true
+        }
+    },
+    "outgoing": {
+        "smtp": {
+            "host": "mail.eastlink.ca",
+            "port": 465,
+            "security": "ssl",
+            "security_documented": true
+        }
+    },
+    "username": "Your full email address, including the domain.",
+    "authentication": "The provider profile specifies password authentication over an encrypted connection. Check your account security settings for any app-password requirement.",
+    "auth_methods": null,
+    "notes": [
+        "Enter mail.eastlink.ca in both server fields. A client that builds the outgoing name by replacing mail with smtp has changed the address Eastlink publishes.",
+        "Choose port 587 for STARTTLS. If the app is set to SSL/TLS from the start of the connection, use 465. Changing only the port leaves the two settings mismatched."
+    ],
+    "undocumented": [],
+    "sources": [
+        "https://autoconfig.eastlink.ca/mail/config-v1.1.xml"
+    ],
+    "guide": "https://emails.help/eastlink/server-settings",
+    "verified": "2026-12-12"
+}

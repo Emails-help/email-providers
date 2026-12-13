@@ -1,0 +1,47 @@
+{
+    "slug": "email-it",
+    "name": "Email.it",
+    "domains": [
+        "email.it"
+    ],
+    "mx_patterns": [],
+    "client_access": true,
+    "incoming": {
+        "imap": {
+            "host": "in.email.it",
+            "port": 993,
+            "security": "ssl",
+            "security_documented": true
+        },
+        "pop3": {
+            "host": "pop.email.it",
+            "port": 995,
+            "security": "ssl",
+            "security_documented": true
+        }
+    },
+    "outgoing": {
+        "smtp": {
+            "host": "out.email.it",
+            "port": 465,
+            "security": "ssl",
+            "security_documented": true,
+            "alternative": {
+                "port": 587,
+                "security": "starttls"
+            }
+        }
+    },
+    "username": "Your full email address",
+    "authentication": null,
+    "auth_methods": null,
+    "notes": [
+        "Older guides list imapmail.email.it and popmail.email.it; those hostnames no longer exist."
+    ],
+    "undocumented": [],
+    "sources": [
+        "https://www.email.it/faq"
+    ],
+    "guide": null,
+    "verified": "2026-12-13"
+}

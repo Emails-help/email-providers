@@ -1,0 +1,44 @@
+{
+    "slug": "interia",
+    "name": "Interia Mail",
+    "domains": [
+        "interia.pl"
+    ],
+    "mx_patterns": [],
+    "client_access": true,
+    "incoming": {
+        "imap": {
+            "host": "poczta.interia.pl",
+            "port": 993,
+            "security": "ssl",
+            "security_documented": true
+        },
+        "pop3": {
+            "host": "poczta.interia.pl",
+            "port": 995,
+            "security": "ssl",
+            "security_documented": true
+        }
+    },
+    "outgoing": {
+        "smtp": {
+            "host": "poczta.interia.pl",
+            "port": 465,
+            "security": "ssl",
+            "security_documented": true
+        }
+    },
+    "username": "Your full email address, including the domain.",
+    "authentication": "The provider profile specifies password authentication over an encrypted connection. Check your account security settings for any app-password requirement.",
+    "auth_methods": null,
+    "notes": [
+        "The Polish word poczta is part of the hostname. Enter poczta.interia.pl as written for both receiving and sending, even in an English-language app.",
+        "Use 993 for an IMAP account and 995 for POP. Changing just the number does not convert a POP account to IMAP. If the current account contains locally downloaded mail, save a copy before switching."
+    ],
+    "undocumented": [],
+    "sources": [
+        "https://autoconfig.interia.pl/mail/config-v1.1.xml"
+    ],
+    "guide": "https://emails.help/interia/server-settings",
+    "verified": "2026-12-12"
+}

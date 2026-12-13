@@ -2,20 +2,64 @@
 
 Dataset version: 1
 
+- `bell-mail`: username is missing or not in the exact mapping; auth_methods is missing, null or invalid.
+- `bluewin`: username is missing or not in the exact mapping; auth_methods is missing, null or invalid.
+- `bt-email`: username is missing or not in the exact mapping; auth_methods is missing, null or invalid.
 - `cox` smtp alternative: security undocumented; security None unsupported.
+- `dreamhost`: no fixed domains; username is missing or not in the exact mapping; auth_methods is missing, null or invalid.
+- `eastlink`: username is missing or not in the exact mapping; auth_methods is missing, null or invalid.
+- `eclipso`: username is missing or not in the exact mapping; auth_methods is missing, null or invalid.
+- `email-it`: auth_methods is missing, null or invalid.
+- `ewe-mail`: username is missing or not in the exact mapping; auth_methods is missing, null or invalid.
+- `free-fr`: username is missing or not in the exact mapping; auth_methods is missing, null or invalid.
+- `freenet-mail`: username is missing or not in the exact mapping; auth_methods is missing, null or invalid.
 - `frontier`: auth_methods is missing, null or invalid.
+- `gandi-mail`: no fixed domains; username is missing or not in the exact mapping; auth_methods is missing, null or invalid.
 - `godaddy`: no fixed domains.
+- `hetzner-mail`: no fixed domains; username is missing or not in the exact mapping; auth_methods is missing, null or invalid.
+- `hostinger-email`: no fixed domains; username is missing or not in the exact mapping; auth_methods is missing, null or invalid.
+- `hover-mail`: no fixed domains; username is missing or not in the exact mapping; auth_methods is missing, null or invalid.
+- `inbox-lv`: username is missing or not in the exact mapping; auth_methods is missing, null or invalid.
+- `infomaniak`: no fixed domains; username is missing or not in the exact mapping; auth_methods is missing, null or invalid.
+- `init7`: username is missing or not in the exact mapping; auth_methods is missing, null or invalid.
+- `interia`: username is missing or not in the exact mapping; auth_methods is missing, null or invalid.
+- `libero-mail`: username is missing or not in the exact mapping; auth_methods is missing, null or invalid.
+- `mail-de`: username is missing or not in the exact mapping; auth_methods is missing, null or invalid.
+- `mail-ee`: username is missing or not in the exact mapping; auth_methods is missing, null or invalid.
+- `mail-ru`: username is missing or not in the exact mapping; auth_methods is missing, null or invalid.
+- `mailbox-org`: username is missing or not in the exact mapping; auth_methods is missing, null or invalid.
 - `microsoft-365`: no fixed domains.
+- `migadu`: no fixed domains; username is missing or not in the exact mapping; auth_methods is missing, null or invalid.
+- `namecheap-private-email`: no fixed domains; username is missing or not in the exact mapping; auth_methods is missing, null or invalid.
 - `netzero`: username is missing or not in the exact mapping.
+- `orange-mail`: username is missing or not in the exact mapping; auth_methods is missing, null or invalid.
 - `outlook` Apple: Apple payload has no OAuth authentication value.
+- `post-luxembourg`: username is missing or not in the exact mapping; auth_methods is missing, null or invalid.
+- `posteo`: username is missing or not in the exact mapping; auth_methods is missing, null or invalid.
 - `proton`: client_access is not true; username is missing or not in the exact mapping; auth_methods is missing, null or invalid; no eligible incoming server; no eligible outgoing server.
+- `purelymail`: username is missing or not in the exact mapping; auth_methods is missing, null or invalid.
+- `runbox`: username is missing or not in the exact mapping; auth_methods is missing, null or invalid.
+- `seznam`: username is missing or not in the exact mapping; auth_methods is missing, null or invalid.
+- `sfr-mail`: username is missing or not in the exact mapping; auth_methods is missing, null or invalid.
+- `sky-email`: username is missing or not in the exact mapping; auth_methods is missing, null or invalid.
+- `soverin`: auth_methods is missing, null or invalid.
 - `spectrum-brighthouse` smtp: security undocumented; security None unsupported.
 - `spectrum-brighthouse`: no eligible outgoing server.
 - `spectrum-charter` smtp: security undocumented; security None unsupported.
 - `spectrum-charter`: no eligible outgoing server.
 - `spectrum-twc` smtp: security undocumented; security None unsupported.
 - `spectrum-twc`: no eligible outgoing server.
+- `startmail`: username is missing or not in the exact mapping; auth_methods is missing, null or invalid.
+- `strato-mail`: no fixed domains; username is missing or not in the exact mapping; auth_methods is missing, null or invalid.
+- `talktalk`: auth_methods is missing, null or invalid.
+- `telia-mail`: username is missing or not in the exact mapping; auth_methods is missing, null or invalid.
+- `telstra-mail`: username is missing or not in the exact mapping; auth_methods is missing, null or invalid.
+- `tiscali-mail`: username is missing or not in the exact mapping; auth_methods is missing, null or invalid.
 - `tuta`: client_access is not true; username is missing or not in the exact mapping; auth_methods is missing, null or invalid; no eligible incoming server; no eligible outgoing server.
+- `ukr-net`: username is missing or not in the exact mapping; auth_methods is missing, null or invalid.
+- `virgilio-mail`: username is missing or not in the exact mapping; auth_methods is missing, null or invalid.
+- `virgin-media-email`: username is missing or not in the exact mapping; auth_methods is missing, null or invalid.
+- `vivaldi-mail`: username is missing or not in the exact mapping; auth_methods is missing, null or invalid.
 - `windstream` smtp alternative: security undocumented; security None unsupported.
 - `yahoo` smtp alternative: security undocumented; security None unsupported.
 - `yandex` smtp alternative: security undocumented; security None unsupported.

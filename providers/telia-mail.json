@@ -1,0 +1,44 @@
+{
+    "slug": "telia-mail",
+    "name": "Telia Mail",
+    "domains": [
+        "telia.com"
+    ],
+    "mx_patterns": [],
+    "client_access": true,
+    "incoming": {
+        "imap": {
+            "host": "mailin.telia.com",
+            "port": 993,
+            "security": "ssl",
+            "security_documented": true
+        },
+        "pop3": {
+            "host": "mailin.telia.com",
+            "port": 995,
+            "security": "ssl",
+            "security_documented": true
+        }
+    },
+    "outgoing": {
+        "smtp": {
+            "host": "mailout.telia.com",
+            "port": 465,
+            "security": "ssl",
+            "security_documented": true
+        }
+    },
+    "username": "Your full email address, including the domain.",
+    "authentication": "The provider profile specifies password authentication over an encrypted connection. Check your account security settings for any app-password requirement.",
+    "auth_methods": null,
+    "notes": [
+        "Telia separates the servers by direction. Both incoming protocols use mailin.telia.com. The outgoing field takes mailout.telia.com, regardless of whether you read mail with IMAP or POP.",
+        "Your app may store a separate outgoing identity. Open its SMTP settings and check the mailout host. Use 465 with SSL/TLS or 587 with STARTTLS, as listed in the Telia profile."
+    ],
+    "undocumented": [],
+    "sources": [
+        "https://autoconfig.telia.com/mail/config-v1.1.xml"
+    ],
+    "guide": "https://emails.help/telia-mail/server-settings",
+    "verified": "2026-12-12"
+}

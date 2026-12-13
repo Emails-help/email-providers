@@ -1,0 +1,41 @@
+{
+    "slug": "soverin",
+    "name": "Soverin",
+    "domains": [
+        "soverin.net"
+    ],
+    "mx_patterns": [],
+    "client_access": true,
+    "incoming": {
+        "imap": {
+            "host": "imap.soverin.net",
+            "port": 993,
+            "security": "ssl",
+            "security_documented": true
+        }
+    },
+    "outgoing": {
+        "smtp": {
+            "host": "smtp.soverin.net",
+            "port": 465,
+            "security": "ssl",
+            "security_documented": true,
+            "alternative": {
+                "port": 587,
+                "security": "starttls"
+            }
+        }
+    },
+    "username": "Your full email address",
+    "authentication": null,
+    "auth_methods": null,
+    "notes": [
+        "IMAP also works on port 143 with STARTTLS."
+    ],
+    "undocumented": [],
+    "sources": [
+        "https://soverin.zammad.com/help/en-gb/12-email-apps-and-imap/38-imap-and-smtp-settings"
+    ],
+    "guide": null,
+    "verified": "2026-12-13"
+}

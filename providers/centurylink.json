@@ -1,7 +1,4 @@
 {
-    "auth_methods": [
-        "password"
-    ],
     "slug": "centurylink",
     "name": "CenturyLink Email",
     "domains": [
@@ -48,6 +45,9 @@
     },
     "username": "Your full email address",
     "authentication": "Use your regular CenturyLink email password.",
+    "auth_methods": [
+        "password"
+    ],
     "notes": [
         "CenturyLink moved all email to a new service in October 2022 — apps set up before then may need these updated settings.",
         "qwestoffice.net uses different servers (pop.qwestoffice.net and smtp.qwestoffice.net)."

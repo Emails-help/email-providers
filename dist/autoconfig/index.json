@@ -7,6 +7,9 @@
     "thunderbird/att.xml",
     "apple/att.mobileconfig"
   ],
+  "bell-mail": [],
+  "bluewin": [],
+  "bt-email": [],
   "centurylink": [
     "thunderbird/centurylink.xml",
     "apple/centurylink.mobileconfig"
@@ -15,15 +18,23 @@
     "thunderbird/cox.xml",
     "apple/cox.mobileconfig"
   ],
+  "dreamhost": [],
   "earthlink": [
     "thunderbird/earthlink.xml",
     "apple/earthlink.mobileconfig"
   ],
+  "eastlink": [],
+  "eclipso": [],
+  "email-it": [],
+  "ewe-mail": [],
   "fastmail": [
     "thunderbird/fastmail.xml",
     "apple/fastmail.mobileconfig"
   ],
+  "free-fr": [],
+  "freenet-mail": [],
   "frontier": [],
+  "gandi-mail": [],
   "gmail": [
     "thunderbird/gmail.xml",
     "apple/gmail.mobileconfig"
@@ -37,40 +48,73 @@
     "apple/gmx-net.mobileconfig"
   ],
   "godaddy": [],
+  "hetzner-mail": [],
+  "hostinger-email": [],
+  "hover-mail": [],
   "icloud": [
     "thunderbird/icloud.xml",
     "apple/icloud.mobileconfig"
   ],
+  "inbox-lv": [],
+  "infomaniak": [],
+  "init7": [],
+  "interia": [],
   "juno": [
     "thunderbird/juno.xml",
     "apple/juno.mobileconfig"
   ],
+  "libero-mail": [],
   "mail-com": [
     "thunderbird/mail-com.xml",
     "apple/mail-com.mobileconfig"
   ],
+  "mail-de": [],
+  "mail-ee": [],
+  "mail-ru": [],
+  "mailbox-org": [],
   "microsoft-365": [],
+  "migadu": [],
+  "namecheap-private-email": [],
   "netzero": [],
   "optimum": [
     "thunderbird/optimum.xml",
     "apple/optimum.mobileconfig"
   ],
+  "orange-mail": [],
   "outlook": [
     "thunderbird/outlook.xml"
   ],
+  "post-luxembourg": [],
+  "posteo": [],
   "proton": [],
+  "purelymail": [],
+  "runbox": [],
+  "seznam": [],
+  "sfr-mail": [],
+  "sky-email": [],
+  "soverin": [],
   "spectrum-brighthouse": [],
   "spectrum-charter": [],
   "spectrum-twc": [],
+  "startmail": [],
+  "strato-mail": [],
   "suddenlink": [
     "thunderbird/suddenlink.xml",
     "apple/suddenlink.mobileconfig"
   ],
+  "talktalk": [],
+  "telia-mail": [],
+  "telstra-mail": [],
+  "tiscali-mail": [],
   "tuta": [],
+  "ukr-net": [],
   "verizon": [
     "thunderbird/verizon.xml",
     "apple/verizon.mobileconfig"
   ],
+  "virgilio-mail": [],
+  "virgin-media-email": [],
+  "vivaldi-mail": [],
   "web-de": [
     "thunderbird/web-de.xml",
     "apple/web-de.mobileconfig"

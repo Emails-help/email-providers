@@ -1,0 +1,47 @@
+{
+    "slug": "sfr-mail",
+    "name": "SFR Mail",
+    "domains": [
+        "sfr.fr",
+        "neuf.fr",
+        "cegetel.net",
+        "9online.fr"
+    ],
+    "mx_patterns": [],
+    "client_access": true,
+    "incoming": {
+        "imap": {
+            "host": "imap.sfr.fr",
+            "port": 993,
+            "security": "ssl",
+            "security_documented": true
+        },
+        "pop3": {
+            "host": "pop.sfr.fr",
+            "port": 995,
+            "security": "ssl",
+            "security_documented": true
+        }
+    },
+    "outgoing": {
+        "smtp": {
+            "host": "smtp.sfr.fr",
+            "port": 465,
+            "security": "ssl",
+            "security_documented": true
+        }
+    },
+    "username": "SFR calls for a full email address. Confirm the account identifier for legacy domains.",
+    "authentication": "SFR lists normal password authentication.",
+    "auth_methods": null,
+    "notes": [
+        "SFR lists the same mail hosts for several address endings. Its incoming examples also show a different domain. Confirm your actual mailbox identifier rather than changing your address to match the example.",
+        "For authenticated mail submission, SFR pairs 465 with SSL/TLS and 587 with STARTTLS. If your client offers both, check the outgoing pair independently of the IMAP setting."
+    ],
+    "undocumented": [],
+    "sources": [
+        "https://assistance.sfr.fr/sfrmail-appli/sfrmail/configurer-messagerie-recevoir-email-sfr.html"
+    ],
+    "guide": "https://emails.help/sfr-mail/server-settings",
+    "verified": "2026-12-12"
+}

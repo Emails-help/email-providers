@@ -1,5 +1,4 @@
 {
-  "auth_methods": ["password"],
     "slug": "godaddy",
     "name": "GoDaddy Professional Email",
     "domains": [],
@@ -25,6 +24,9 @@
     },
     "username": "Your full email address",
     "authentication": "Your email password — not your GoDaddy account password.",
+    "auth_methods": [
+        "password"
+    ],
     "notes": [
         "Microsoft 365 from GoDaddy uses Microsoft’s servers instead; GoDaddy recommends Exchange settings or Outlook on the web for it.",
         "Older Workspace Email accounts use the same IMAP and SMTP servers. GoDaddy is retiring Workspace Email."

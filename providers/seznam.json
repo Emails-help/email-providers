@@ -1,0 +1,45 @@
+{
+    "slug": "seznam",
+    "name": "Seznam Email",
+    "domains": [
+        "seznam.cz"
+    ],
+    "mx_patterns": [],
+    "client_access": true,
+    "incoming": {
+        "imap": {
+            "host": "imap.seznam.cz",
+            "port": 993,
+            "security": "ssl",
+            "security_documented": true
+        },
+        "pop3": {
+            "host": "pop3.seznam.cz",
+            "port": 995,
+            "security": "ssl",
+            "security_documented": true
+        }
+    },
+    "outgoing": {
+        "smtp": {
+            "host": "smtp.seznam.cz",
+            "port": 465,
+            "security": "ssl",
+            "security_documented": true
+        }
+    },
+    "username": "Your full email address, including the domain.",
+    "authentication": "The profile offers OAuth2 and password sign-in. Two-factor verification can require a separate app password.",
+    "auth_methods": null,
+    "notes": [
+        "If the sign-in window opens in your browser, follow Seznam’s authorization flow. If the client asks for a password directly, check the account’s two-factor settings.",
+        "Seznam says a special access password may be necessary with two-factor verification. Check its mail application instructions and make sure outgoing authentication is enabled before retrying."
+    ],
+    "undocumented": [],
+    "sources": [
+        "https://autoconfig.seznam.cz/mail/config-v1.1.xml",
+        "https://o-seznam.cz/napoveda/email/mohlo-by-se-hodit/postovni-programy-a-aplikace/"
+    ],
+    "guide": "https://emails.help/seznam/server-settings",
+    "verified": "2026-12-12"
+}

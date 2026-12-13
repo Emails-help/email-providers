@@ -1,0 +1,46 @@
+{
+    "slug": "purelymail",
+    "name": "Purelymail",
+    "domains": [
+        "purelymail.com"
+    ],
+    "mx_patterns": [],
+    "client_access": true,
+    "incoming": {
+        "imap": {
+            "host": "imap.purelymail.com",
+            "port": 993,
+            "security": "ssl",
+            "security_documented": true
+        },
+        "pop3": {
+            "host": "pop3.purelymail.com",
+            "port": 995,
+            "security": "ssl",
+            "security_documented": true
+        }
+    },
+    "outgoing": {
+        "smtp": {
+            "host": "smtp.purelymail.com",
+            "port": 465,
+            "security": "ssl",
+            "security_documented": true
+        }
+    },
+    "username": "Your full email address, including the domain.",
+    "authentication": "Use your mailbox password, or an app password when two-factor authentication is enabled.",
+    "auth_methods": null,
+    "notes": [
+        "For mail hosted at Purelymail, enter the provider’s server names even when the part after @ belongs to your business. Purelymail warns that POP downloads may remove messages from the server.",
+        "If two-factor authentication is enabled, Purelymail requires an app password. Create one for the device. For clients that only support STARTTLS for outgoing mail, the provider also lists port 587."
+    ],
+    "undocumented": [],
+    "sources": [
+        "https://purelymail.com/docs/setup/technical",
+        "https://purelymail.com/docs/deviceSetup",
+        "https://autoconfig.purelymail.com/mail/config-v1.1.xml"
+    ],
+    "guide": "https://emails.help/purelymail/server-settings",
+    "verified": "2026-12-12"
+}

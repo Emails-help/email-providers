@@ -1,5 +1,4 @@
 {
-  "auth_methods": ["password"],
     "slug": "mail-com",
     "name": "mail.com",
     "domains": [
@@ -37,6 +36,9 @@
     },
     "username": "Your full email address",
     "authentication": "Use your regular mail.com password. Application-specific password support is not confirmed by the cited troubleshooting page.",
+    "auth_methods": [
+        "password"
+    ],
     "notes": [
         "POP3, IMAP and SMTP are mail.com Premium features only — free accounts use the website or the mail.com Mail app.",
         "Access is switched off by default: Email › Settings › POP3 & IMAP › “Enable access to this account via POP3 and IMAP”. mail.com turns it off again after long non-use.",

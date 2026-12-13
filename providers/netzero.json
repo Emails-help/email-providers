@@ -1,7 +1,4 @@
 {
-    "auth_methods": [
-        "password"
-    ],
     "slug": "netzero",
     "name": "NetZero",
     "domains": [
@@ -28,6 +25,9 @@
     },
     "username": "Conflicting instructions: NetZero Member ID or full email address",
     "authentication": "Use your NetZero email password. Outgoing mail requires sign-in.",
+    "auth_methods": [
+        "password"
+    ],
     "notes": [
         "NetZero publishes no IMAP server — POP3 only. Set “Delete email from server” to Never so a second device and webmail can still see your mail.",
         "Webmail is on netzero.net; addresses and mail servers are on netzero.com. A hostname that looks almost right is usually this.",

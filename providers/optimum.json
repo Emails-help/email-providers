@@ -1,7 +1,4 @@
 {
-    "auth_methods": [
-        "password"
-    ],
     "slug": "optimum",
     "name": "Optimum Email",
     "domains": [
@@ -33,6 +30,9 @@
     },
     "username": "Your full email address",
     "authentication": "The password for your email address. Turn on “My outgoing server requires authentication”.",
+    "auth_methods": [
+        "password"
+    ],
     "notes": [
         "Optimum recommends IMAP if you read email on more than one device.",
         "Settings checked against Optimum’s FAQ “Can I access my Optimum or Suddenlink email using an email client?” on 1 December 2026: IMAP mail.optimum.net 993, POP mail.optimum.net 995, SMTP mail.optimum.net 465, all SSL. The FAQ is rendered by JavaScript, so a plain HTTP fetch does not show the values."

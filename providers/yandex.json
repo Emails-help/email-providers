@@ -1,5 +1,4 @@
 {
-  "auth_methods": ["app-password"],
     "slug": "yandex",
     "name": "Yandex Mail",
     "domains": [
@@ -29,6 +28,9 @@
     },
     "username": "The part of your address before the @",
     "authentication": "An app password (type “Mail”) created in your Yandex ID. It’s shown only once.",
+    "auth_methods": [
+        "app-password"
+    ],
     "notes": [
         "Turn on mail-client access first: Mail settings › Email clients › “From the imap.yandex.com server via IMAP”, plus “App passwords and OAuth tokens”.",
         "Yandex no longer updates POP3 support and doesn’t guarantee it works."

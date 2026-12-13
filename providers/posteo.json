@@ -1,0 +1,50 @@
+{
+    "slug": "posteo",
+    "name": "Posteo",
+    "domains": [
+        "posteo.de",
+        "posteo.com",
+        "posteo.net",
+        "posteo.us",
+        "posteo.at",
+        "posteo.ch",
+        "posteo.co.uk"
+    ],
+    "mx_patterns": [],
+    "client_access": true,
+    "incoming": {
+        "imap": {
+            "host": "posteo.de",
+            "port": 993,
+            "security": "ssl",
+            "security_documented": true
+        },
+        "pop3": {
+            "host": "posteo.de",
+            "port": 995,
+            "security": "ssl",
+            "security_documented": true
+        }
+    },
+    "outgoing": {
+        "smtp": {
+            "host": "posteo.de",
+            "port": 465,
+            "security": "ssl",
+            "security_documented": true
+        }
+    },
+    "username": "Your full email address, including the domain.",
+    "authentication": "Use the mail-app credential from your Posteo account. The profile describes password authentication, without identifying the credential type.",
+    "auth_methods": null,
+    "notes": [
+        "Posteo publishes the same host for IMAP, POP and SMTP. Keep posteo.de in the server field even if your address ends in posteo.net, posteo.com or posteo.us.",
+        "Keep the address you sign in with, including its actual suffix. The profile uses the whole address as the username. Changing the ending in both fields can send the app looking for a different account."
+    ],
+    "undocumented": [],
+    "sources": [
+        "https://autoconfig.posteo.de/mail/config-v1.1.xml"
+    ],
+    "guide": "https://emails.help/posteo/server-settings",
+    "verified": "2026-12-12"
+}

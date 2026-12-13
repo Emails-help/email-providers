@@ -1,5 +1,4 @@
 {
-  "auth_methods": ["app-password"],
     "slug": "aol",
     "name": "AOL Mail",
     "domains": [
@@ -31,6 +30,9 @@
     },
     "username": "Your full email address",
     "authentication": "An app password from your AOL Account Security page — unless your app signs in through AOL’s own sign-in page.",
+    "auth_methods": [
+        "app-password"
+    ],
     "notes": [
         "IMAP keeps the app and mail.aol.com in sync; POP only downloads the Inbox."
     ],

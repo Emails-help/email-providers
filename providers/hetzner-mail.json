@@ -1,0 +1,44 @@
+{
+    "slug": "hetzner-mail",
+    "name": "Hetzner Managed Email",
+    "domains": [],
+    "mx_patterns": [
+        "your-server.de"
+    ],
+    "client_access": true,
+    "incoming": {
+        "imap": {
+            "host": "mail.your-server.de",
+            "port": 993,
+            "security": "ssl",
+            "security_documented": true
+        },
+        "pop3": {
+            "host": "mail.your-server.de",
+            "port": 995,
+            "security": "ssl",
+            "security_documented": true
+        }
+    },
+    "outgoing": {
+        "smtp": {
+            "host": "mail.your-server.de",
+            "port": 587,
+            "security": "starttls",
+            "security_documented": true
+        }
+    },
+    "username": "Your full mailbox email address",
+    "authentication": "Use the password assigned to the mailbox.",
+    "auth_methods": null,
+    "notes": [
+        "If Outlook connects but the folder hierarchy looks wrong, check the IMAP root folder path. Hetzner suggests INBOX for affected Outlook configurations.",
+        "Hetzner specifies mail.your-server.de literally. Enter that hostname unchanged in both directions, even when your email address ends in a custom domain. The username still includes your actual domain."
+    ],
+    "undocumented": [],
+    "sources": [
+        "https://docs.hetzner.com/managed/email/set-up-email-account/setting-up-an-email-account/"
+    ],
+    "guide": "https://emails.help/hetzner-mail/server-settings",
+    "verified": "2026-12-12"
+}

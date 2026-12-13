@@ -1,5 +1,4 @@
 {
-  "auth_methods": null,
     "slug": "proton",
     "name": "Proton Mail",
     "domains": [
@@ -10,6 +9,7 @@
         "protonmail.ch"
     ],
     "client_access": false,
+    "auth_methods": null,
     "notes": [],
     "undocumented": [],
     "sources": [

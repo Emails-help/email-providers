@@ -1,5 +1,4 @@
 {
-  "auth_methods": ["oauth2","app-password"],
     "slug": "verizon",
     "name": "Verizon.net (AOL Mail)",
     "domains": [
@@ -31,6 +30,10 @@
     },
     "username": "Your full address, including @verizon.net",
     "authentication": "Use an app that supports OAuth2, or create an AOL app password.",
+    "auth_methods": [
+        "oauth2",
+        "app-password"
+    ],
     "notes": [
         "Verizon retired its email service; verizon.net addresses that moved to AOL use these AOL-published settings.",
         "If your verizon.net address moved to Yahoo instead, use Yahoo Mail’s settings."

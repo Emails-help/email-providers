@@ -1,7 +1,4 @@
 {
-    "auth_methods": [
-        "password"
-    ],
     "slug": "windstream",
     "name": "Windstream (Kinetic) Email",
     "domains": [
@@ -31,6 +28,9 @@
     },
     "username": "Your full email address",
     "authentication": "Use your windstream.net email password.",
+    "auth_methods": [
+        "password"
+    ],
     "notes": [
         "Windstream recommends IMAP. If one device uses IMAP, set every device to IMAP to avoid “POP lock”.",
         "Accounts with no Webmail, POP or IMAP activity for 180 days become inactive."

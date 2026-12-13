@@ -1,0 +1,45 @@
+{
+    "slug": "vivaldi-mail",
+    "name": "Vivaldi Webmail",
+    "domains": [
+        "vivaldi.net"
+    ],
+    "mx_patterns": [],
+    "client_access": true,
+    "incoming": {
+        "imap": {
+            "host": "imap.vivaldi.net",
+            "port": 993,
+            "security": "ssl",
+            "security_documented": true
+        },
+        "pop3": {
+            "host": "pop3.vivaldi.net",
+            "port": 995,
+            "security": "ssl",
+            "security_documented": true
+        }
+    },
+    "outgoing": {
+        "smtp": {
+            "host": "smtp.vivaldi.net",
+            "port": 465,
+            "security": "ssl",
+            "security_documented": true
+        }
+    },
+    "username": "For the manual profile use the part before @vivaldi.net.",
+    "authentication": "Follow Vivaldi’s OAuth or app-password instructions for the selected connection.",
+    "auth_methods": null,
+    "notes": [
+        "Vivaldi Mail can also manage accounts from other companies. These settings apply to an actual @vivaldi.net mailbox. Use your own provider’s settings for other addresses in the Vivaldi app.",
+        "Vivaldi recommends OAuth when two-factor authentication is off. If you use two-factor authentication, create an app-specific password for the client. The manual profile uses the part of your address before @ as its username."
+    ],
+    "undocumented": [],
+    "sources": [
+        "https://autoconfig.vivaldi.net/mail/config-v1.1.xml",
+        "https://help.vivaldi.com/services/webmail/setting-up-vivaldi-mail-in-a-mail-client/"
+    ],
+    "guide": "https://emails.help/vivaldi-mail/server-settings",
+    "verified": "2026-12-12"
+}

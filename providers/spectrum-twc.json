@@ -1,7 +1,4 @@
 {
-    "auth_methods": [
-        "password"
-    ],
     "slug": "spectrum-twc",
     "name": "Spectrum Email (Roadrunner / TWC)",
     "domains": [
@@ -29,6 +26,9 @@
     },
     "username": "Your full Spectrum-provided email address",
     "authentication": "Your Spectrum email password. Outgoing mail requires authentication.",
+    "auth_methods": [
+        "password"
+    ],
     "notes": [
         "Spectrum lists IMAP with SSL on, incoming port 993 and outgoing port 587.",
         "Two-domain accounts (roadrunner.com / adelphia.net, mi.rr.com / twmi.rr.com, nycap.rr.com / berkshire.rr.com): sign in to email apps with the roadrunner.com, mi.rr.com or nycap.rr.com address.",
