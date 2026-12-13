@@ -1,0 +1,54 @@
+name: Sync from emails.help
+
+# The website is where providers are checked and edited. Once a week, and on
+# demand, this copies the live dataset in and opens a pull request when
+# anything changed, so the repository never drifts from the site.
+
+on:
+  schedule:
+    - cron: '17 4 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: sync-from-site
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install jsonschema
+      - name: Copy the live dataset
+        id: sync
+        run: |
+          python3 scripts/sync_from_site.py | tee sync.log
+          echo "summary=$(head -1 sync.log)" >> "$GITHUB_OUTPUT"
+      - run: python3 scripts/build_autoconfig.py
+      - run: python3 scripts/validate.py
+      - run: python3 -m unittest discover -s tests
+      - name: Open or update the pull request
+        uses: peter-evans/create-pull-request@v7
+        with:
+          branch: sync/site-dataset
+          delete-branch: true
+          add-paths: |
+            providers/*.json
+            dist/**
+          commit-message: 'Sync providers from emails.help'
+          author: Emails.help <contact@emails.help>
+          committer: Emails.help <contact@emails.help>
+          title: 'Sync providers from emails.help'
+          body: |
+            Copied from https://emails.help/api/email-providers.json by the weekly sync.
+
+            ${{ steps.sync.outputs.summary }}
+
+            `auth_methods` is kept from this repository wherever the site does not publish it, and is `null` for providers not yet curated. Validation, the autoconfig build and the tests passed before this pull request was opened.

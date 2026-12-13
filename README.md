@@ -112,6 +112,10 @@ Archived on Zenodo with a DOI that always resolves to the latest version:
 
 Also available as a [Hugging Face dataset](https://huggingface.co/datasets/emailshelp/email-provider-settings) (CSV and JSON).
 
+## Staying in step with the site
+
+The website is where providers are checked and edited. A weekly workflow (`.github/workflows/sync.yml`, also runnable by hand) copies [the live dataset](https://emails.help/api/email-providers.json) into `providers/` and `dist/`, rebuilds the autoconfig files, validates everything and opens a pull request when something changed. `auth_methods` is kept from this repository until the site publishes it; a provider new to the repository starts with `null`. To run it locally: `python3 scripts/sync_from_site.py`.
+
 ## Contributing
 
 Wrong or missing settings are the most useful thing you can send. A provider is one new file; a correction touches one. The rules — first-party sources, cite them, never guess — are in [CONTRIBUTING.md](CONTRIBUTING.md), and CI checks every change against them.
