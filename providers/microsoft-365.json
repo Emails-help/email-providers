@@ -1,5 +1,4 @@
 {
-  "auth_methods": ["password"],
     "slug": "microsoft-365",
     "name": "Microsoft 365",
     "domains": [],
@@ -31,6 +30,9 @@
     },
     "username": "Your full email address",
     "authentication": "Your work or school account password. Turn on “My outgoing server requires authentication” and leave Secure Password Authentication off.",
+    "auth_methods": [
+        "password"
+    ],
     "notes": [
         "Your organisation’s administrator can turn POP, IMAP or SMTP off for your mailbox. If these settings don’t work, ask them first.",
         "Accounts operated by 21Vianet (China) use different servers."

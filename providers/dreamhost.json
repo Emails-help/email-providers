@@ -1,0 +1,44 @@
+{
+    "slug": "dreamhost",
+    "name": "DreamHost Email",
+    "domains": [],
+    "mx_patterns": [
+        "dreamhost.com"
+    ],
+    "client_access": true,
+    "incoming": {
+        "imap": {
+            "host": "imap.dreamhost.com",
+            "port": 993,
+            "security": "ssl",
+            "security_documented": true
+        },
+        "pop3": {
+            "host": "pop.dreamhost.com",
+            "port": 995,
+            "security": "ssl",
+            "security_documented": true
+        }
+    },
+    "outgoing": {
+        "smtp": {
+            "host": "smtp.dreamhost.com",
+            "port": 587,
+            "security": "starttls",
+            "security_documented": true
+        }
+    },
+    "username": "DreamHost describes the part before @ as the username. Some clients require the full address.",
+    "authentication": "Use the password set when you created this email address.",
+    "auth_methods": null,
+    "notes": [
+        "For outgoing mail select STARTTLS on port 587. If the client fills the username automatically, check whether it expects the whole address or only the part before the @ sign.",
+        "DreamHost explains that POP downloads the Inbox. Check Sent and your other folders in webmail before assuming the messages were lost. For a new multi-device setup, configure IMAP and confirm those folders appear."
+    ],
+    "undocumented": [],
+    "sources": [
+        "https://help.dreamhost.com/hc/en-us/articles/214918038-Email-client-configuration-overview"
+    ],
+    "guide": "https://emails.help/dreamhost/server-settings",
+    "verified": "2026-12-12"
+}

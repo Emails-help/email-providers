@@ -1,5 +1,4 @@
 {
-  "auth_methods": ["password"],
     "slug": "xfinity",
     "name": "Xfinity Email (Comcast)",
     "domains": [
@@ -35,6 +34,9 @@
     },
     "username": "Your full Comcast.net email address",
     "authentication": "Your Xfinity ID password. Turn on third-party access first: Xfinity Email › Settings › Security › Third Party Access Security.",
+    "auth_methods": [
+        "password"
+    ],
     "notes": [
         "Port 25 isn’t supported for sending, and POP port 110 no longer works.",
         "Xfinity recommends IMAP, so mail and folders stay in sync across devices."

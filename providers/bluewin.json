@@ -1,0 +1,46 @@
+{
+    "slug": "bluewin",
+    "name": "Bluewin Mail",
+    "domains": [
+        "bluewin.ch",
+        "bluemail.ch"
+    ],
+    "mx_patterns": [],
+    "client_access": true,
+    "incoming": {
+        "imap": {
+            "host": "imaps.bluewin.ch",
+            "port": 993,
+            "security": "ssl",
+            "security_documented": true
+        },
+        "pop3": {
+            "host": "pop3s.bluewin.ch",
+            "port": 995,
+            "security": "ssl",
+            "security_documented": true
+        }
+    },
+    "outgoing": {
+        "smtp": {
+            "host": "smtpauths.bluewin.ch",
+            "port": 465,
+            "security": "ssl",
+            "security_documented": true
+        }
+    },
+    "username": "Your full email address, including the domain.",
+    "authentication": "Use the mailbox email password specified by Swisscom.",
+    "auth_methods": null,
+    "notes": [
+        "The incoming name is imaps.bluewin.ch and the outgoing name is smtpauths.bluewin.ch. Both contain an s immediately before the first dot. Check for a missing letter if automatic setup fails.",
+        "Swisscom identifies the email password for the mailbox and links to My Swisscom to change it. Check the complete email address in the username field before resetting a saved password."
+    ],
+    "undocumented": [],
+    "sources": [
+        "https://autoconfig.bluewin.ch/mail/config-v1.1.xml",
+        "https://www.swisscom.ch/en/residential/help/e-mail/setup.html"
+    ],
+    "guide": "https://emails.help/bluewin/server-settings",
+    "verified": "2026-12-12"
+}

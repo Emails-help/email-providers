@@ -1,0 +1,45 @@
+{
+    "slug": "migadu",
+    "name": "Migadu",
+    "domains": [],
+    "mx_patterns": [
+        "migadu.com"
+    ],
+    "client_access": true,
+    "incoming": {
+        "imap": {
+            "host": "imap.migadu.com",
+            "port": 993,
+            "security": "ssl",
+            "security_documented": true
+        },
+        "pop3": {
+            "host": "pop.migadu.com",
+            "port": 995,
+            "security": "ssl",
+            "security_documented": true
+        }
+    },
+    "outgoing": {
+        "smtp": {
+            "host": "smtp.migadu.com",
+            "port": 465,
+            "security": "ssl",
+            "security_documented": true
+        }
+    },
+    "username": "Your full mailbox email address",
+    "authentication": "Choose normal password authentication for both connections.",
+    "auth_methods": null,
+    "notes": [
+        "If automatic setup is unavailable for your domain, enter the servers below manually. Choose IMAP when more than one device needs access to the same folders.",
+        "Check both username fields in the manual setup screen. Migadu expects the complete address entered at the start of setup in both places. A saved outgoing identity for a different mailbox can make receiving work while sending fails."
+    ],
+    "undocumented": [],
+    "sources": [
+        "https://www.migadu.com/guides/thunderbird/",
+        "https://www.migadu.com/guides/"
+    ],
+    "guide": "https://emails.help/migadu/server-settings",
+    "verified": "2026-12-12"
+}

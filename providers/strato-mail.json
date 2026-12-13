@@ -1,0 +1,44 @@
+{
+    "slug": "strato-mail",
+    "name": "STRATO Mail",
+    "domains": [],
+    "mx_patterns": [
+        "rzone.de"
+    ],
+    "client_access": true,
+    "incoming": {
+        "imap": {
+            "host": "imap.strato.de",
+            "port": 993,
+            "security": "ssl",
+            "security_documented": true
+        },
+        "pop3": {
+            "host": "pop3.strato.de",
+            "port": 995,
+            "security": "ssl",
+            "security_documented": true
+        }
+    },
+    "outgoing": {
+        "smtp": {
+            "host": "smtp.strato.de",
+            "port": 465,
+            "security": "ssl",
+            "security_documented": true
+        }
+    },
+    "username": "Your full mailbox email address",
+    "authentication": "Select normal password authentication and enter your complete email address.",
+    "auth_methods": null,
+    "notes": [
+        "These settings cover STRATO hosting packages and managed servers. Keep encryption enabled and choose the normal password option in your app.",
+        "STRATO reserves its smarthost settings for server-side relaying. For an ordinary desktop or phone app, use smtp.strato.de with SSL/TLS on 465. A relay configuration copied from a server guide can prevent normal submission."
+    ],
+    "undocumented": [],
+    "sources": [
+        "https://www.strato.de/faq/mail/e-mailserver-adressen-ports-ssl-tls/"
+    ],
+    "guide": "https://emails.help/strato-mail/server-settings",
+    "verified": "2026-12-12"
+}

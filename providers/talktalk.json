@@ -1,0 +1,49 @@
+{
+    "slug": "talktalk",
+    "name": "TalkTalk Mail (incl. Pipex)",
+    "domains": [
+        "talktalk.net",
+        "pipex.com",
+        "dsl.pipex.com",
+        "dial.pipex.com"
+    ],
+    "mx_patterns": [],
+    "client_access": true,
+    "incoming": {
+        "imap": {
+            "host": "mail.talktalk.net",
+            "port": 993,
+            "security": "ssl",
+            "security_documented": true
+        },
+        "pop3": {
+            "host": "mail.talktalk.net",
+            "port": 995,
+            "security": "ssl",
+            "security_documented": true
+        }
+    },
+    "outgoing": {
+        "smtp": {
+            "host": "smtp.talktalk.net",
+            "port": 587,
+            "security": "starttls",
+            "security_documented": true
+        }
+    },
+    "username": "Your full email address",
+    "authentication": null,
+    "auth_methods": null,
+    "notes": [
+        "Pipex addresses use the same TalkTalk servers, signing in with the full Pipex address.",
+        "TalkTalk no longer accepts MD5 password encryption or Secure Password Authentication (SPA); use normal password sign-in.",
+        "Older hostnames such as imap.dsl.pipex.com no longer work after TalkTalk’s move to secure settings."
+    ],
+    "undocumented": [],
+    "sources": [
+        "https://help-centre.talktalk.co.uk/Email/Set_up_TalkTalk_email/Email_settings_to_access_TalkTalk_emails",
+        "https://community.talktalk.co.uk/t5/Email/Lost-Pipex-authentication/m-p/2954010"
+    ],
+    "guide": null,
+    "verified": "2026-12-13"
+}

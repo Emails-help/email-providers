@@ -1,0 +1,44 @@
+{
+    "slug": "mailbox-org",
+    "name": "mailbox.org",
+    "domains": [
+        "mailbox.org"
+    ],
+    "mx_patterns": [],
+    "client_access": true,
+    "incoming": {
+        "imap": {
+            "host": "imap.mailbox.org",
+            "port": 993,
+            "security": "ssl",
+            "security_documented": true
+        },
+        "pop3": {
+            "host": "pop3.mailbox.org",
+            "port": 995,
+            "security": "ssl",
+            "security_documented": true
+        }
+    },
+    "outgoing": {
+        "smtp": {
+            "host": "smtp.mailbox.org",
+            "port": 465,
+            "security": "ssl",
+            "security_documented": true
+        }
+    },
+    "username": "Your full email address, including the domain.",
+    "authentication": "The provider profile specifies password authentication over an encrypted connection. Check your account security settings for any app-password requirement.",
+    "auth_methods": null,
+    "notes": [
+        "The name after the @ sign stays the same, but each service has its own prefix. In particular, the POP hostname starts with pop3, including the number.",
+        "The provider lists IMAP on 143 with STARTTLS as well as 993 with SSL/TLS. Check the security field before changing the port. A plain connection on 143 is not the listed STARTTLS setup."
+    ],
+    "undocumented": [],
+    "sources": [
+        "https://autoconfig.mailbox.org/mail/config-v1.1.xml"
+    ],
+    "guide": "https://emails.help/mailbox-org/server-settings",
+    "verified": "2026-12-12"
+}

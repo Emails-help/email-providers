@@ -1,0 +1,44 @@
+{
+    "slug": "gandi-mail",
+    "name": "Gandi Mail",
+    "domains": [],
+    "mx_patterns": [
+        "mail.gandi.net"
+    ],
+    "client_access": true,
+    "incoming": {
+        "imap": {
+            "host": "mail.gandi.net",
+            "port": 993,
+            "security": "ssl",
+            "security_documented": true
+        },
+        "pop3": {
+            "host": "mail.gandi.net",
+            "port": 995,
+            "security": "ssl",
+            "security_documented": true
+        }
+    },
+    "outgoing": {
+        "smtp": {
+            "host": "mail.gandi.net",
+            "port": 465,
+            "security": "ssl",
+            "security_documented": true
+        }
+    },
+    "username": "Your full mailbox email address",
+    "authentication": "Use the mailbox password for receiving and for authenticated SMTP.",
+    "auth_methods": null,
+    "notes": [
+        "For SMTP, enable authentication and reuse the complete incoming email address and mailbox password. If you choose port 587 instead of 465, change the encryption selection to STARTTLS too.",
+        "A forward sends messages to another mailbox. Check which address actually stores your mail and configure that mailbox. A Gandi mailbox has its own password and can be accessed using the settings below."
+    ],
+    "undocumented": [],
+    "sources": [
+        "https://docs.gandi.net/en/gandimail/standard_email_settings/"
+    ],
+    "guide": "https://emails.help/gandi-mail/server-settings",
+    "verified": "2026-12-12"
+}

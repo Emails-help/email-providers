@@ -1,0 +1,49 @@
+{
+    "slug": "runbox",
+    "name": "Runbox",
+    "domains": [
+        "runbox.com",
+        "runbox.no",
+        "rbx.run",
+        "rbx.email",
+        "offshore.rocks",
+        "mailhouse.biz"
+    ],
+    "mx_patterns": [],
+    "client_access": true,
+    "incoming": {
+        "imap": {
+            "host": "mail.runbox.com",
+            "port": 993,
+            "security": "ssl",
+            "security_documented": true
+        },
+        "pop3": {
+            "host": "mail.runbox.com",
+            "port": 995,
+            "security": "ssl",
+            "security_documented": true
+        }
+    },
+    "outgoing": {
+        "smtp": {
+            "host": "mail.runbox.com",
+            "port": 465,
+            "security": "ssl",
+            "security_documented": true
+        }
+    },
+    "username": "Use the primary Runbox address shown in webmail, never an alias.",
+    "authentication": "Use the password for the primary Runbox account.",
+    "auth_methods": null,
+    "notes": [
+        "Use the username shown in Runbox webmail. Aliases cannot sign in. Adding a custom domain later may leave your original username unchanged.",
+        "Runbox restricts outgoing mail on a new account until you confirm your alternative email address or pay for a subscription. Check the validation message at the alternative address before changing SMTP ports."
+    ],
+    "undocumented": [],
+    "sources": [
+        "https://help.runbox.com/email-program-settings/"
+    ],
+    "guide": "https://emails.help/runbox/server-settings",
+    "verified": "2026-12-12"
+}

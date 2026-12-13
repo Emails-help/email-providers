@@ -1,0 +1,45 @@
+{
+    "slug": "tiscali-mail",
+    "name": "Tiscali Mail (Italy)",
+    "domains": [
+        "tiscali.it"
+    ],
+    "mx_patterns": [],
+    "client_access": true,
+    "incoming": {
+        "imap": {
+            "host": "imap.tiscali.it",
+            "port": 993,
+            "security": "ssl",
+            "security_documented": true
+        },
+        "pop3": {
+            "host": "pop.tiscali.it",
+            "port": 995,
+            "security": "ssl",
+            "security_documented": true
+        }
+    },
+    "outgoing": {
+        "smtp": {
+            "host": "smtp.tiscali.it",
+            "port": 465,
+            "security": "ssl",
+            "security_documented": true
+        }
+    },
+    "username": "Your full email address, including the domain.",
+    "authentication": "The provider profile specifies password authentication over an encrypted connection. Check your account security settings for any app-password requirement.",
+    "auth_methods": null,
+    "notes": [
+        "Tiscali’s Italian setup guide uses a full address as the account name. These instructions cover tiscali.it. A similarly named mailbox in another country may have a different operator.",
+        "Choose IMAP for access to the same mailbox from both devices. Tiscali warns about using POP on multiple devices. Check for local-only messages on the first computer before changing it."
+    ],
+    "undocumented": [],
+    "sources": [
+        "https://autoconfig.tiscali.it/mail/config-v1.1.xml",
+        "https://assistenza.tiscali.it/servizi/guida/parametri-mail/"
+    ],
+    "guide": "https://emails.help/tiscali-mail/server-settings",
+    "verified": "2026-12-12"
+}

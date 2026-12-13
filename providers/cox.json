@@ -1,5 +1,4 @@
 {
-  "auth_methods": ["app-password"],
     "slug": "cox",
     "name": "Cox Email (Yahoo)",
     "domains": [
@@ -35,6 +34,9 @@
     },
     "username": "Your full cox.net email address",
     "authentication": "A Yahoo app password — your regular password won’t work in email apps.",
+    "auth_methods": [
+        "app-password"
+    ],
     "notes": [
         "Cox moved all cox.net email to Yahoo Mail; Yahoo now handles cox.net email support."
     ],

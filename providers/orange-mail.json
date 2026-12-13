@@ -1,0 +1,45 @@
+{
+    "slug": "orange-mail",
+    "name": "Orange Mail",
+    "domains": [
+        "orange.fr",
+        "wanadoo.fr"
+    ],
+    "mx_patterns": [],
+    "client_access": true,
+    "incoming": {
+        "imap": {
+            "host": "imap.orange.fr",
+            "port": 993,
+            "security": "ssl",
+            "security_documented": true
+        },
+        "pop3": {
+            "host": "pop.orange.fr",
+            "port": 995,
+            "security": "ssl",
+            "security_documented": true
+        }
+    },
+    "outgoing": {
+        "smtp": {
+            "host": "smtp.orange.fr",
+            "port": 465,
+            "security": "ssl",
+            "security_documented": true
+        }
+    },
+    "username": "Your full email address, including the domain.",
+    "authentication": "Use the dedicated email application password for receiving and sending.",
+    "auth_methods": null,
+    "notes": [
+        "For an older @wanadoo.fr address, the servers still end in orange.fr. Enter the full Wanadoo address when the app asks who is signing in.",
+        "Orange specifies a dedicated password for third-party mail software. Check the password saved for both IMAP and SMTP. If you can read messages but cannot reply, check that the outgoing server requires authentication."
+    ],
+    "undocumented": [],
+    "sources": [
+        "https://assistance.orange.fr/nid/434630"
+    ],
+    "guide": "https://emails.help/orange-mail/server-settings",
+    "verified": "2026-12-12"
+}

@@ -1,0 +1,48 @@
+{
+    "slug": "mail-ru",
+    "name": "Mail.ru",
+    "domains": [
+        "mail.ru",
+        "inbox.ru",
+        "list.ru",
+        "bk.ru"
+    ],
+    "mx_patterns": [],
+    "client_access": true,
+    "incoming": {
+        "imap": {
+            "host": "imap.mail.ru",
+            "port": 993,
+            "security": "ssl",
+            "security_documented": true
+        },
+        "pop3": {
+            "host": "pop.mail.ru",
+            "port": 995,
+            "security": "ssl",
+            "security_documented": true
+        }
+    },
+    "outgoing": {
+        "smtp": {
+            "host": "smtp.mail.ru",
+            "port": 465,
+            "security": "ssl",
+            "security_documented": true
+        }
+    },
+    "username": "Your full email address, including the domain.",
+    "authentication": "Use OAuth2 where offered for IMAP and SMTP, or the mail-program password for manual password sign-in.",
+    "auth_methods": null,
+    "notes": [
+        "Keep your full address, including its actual domain. The client profile lists the same mail.ru servers for inbox.ru, list.ru and bk.ru accounts.",
+        "Mail.ru directs password-based clients to use a password created for the mail program. Create one in the account security settings. Do not paste it into a support request or send it to anyone."
+    ],
+    "undocumented": [],
+    "sources": [
+        "https://autoconfig.mail.ru/mail/config-v1.1.xml",
+        "https://help.mail.ru/mail/login/mailer/#setup/"
+    ],
+    "guide": "https://emails.help/mail-ru/server-settings",
+    "verified": "2026-12-12"
+}

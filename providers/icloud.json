@@ -1,7 +1,4 @@
 {
-    "auth_methods": [
-        "app-password"
-    ],
     "slug": "icloud",
     "name": "iCloud Mail",
     "domains": [
@@ -29,6 +26,9 @@
     },
     "username": "IMAP: usually the part of your address before the @ (try the full address if that fails). SMTP: your full iCloud address.",
     "authentication": "An app-specific password, generated from your Apple Account — not your normal Apple password.",
+    "auth_methods": [
+        "app-password"
+    ],
     "notes": [
         "iCloud Mail doesn’t support POP.",
         "On Apple devices that meet iCloud’s requirements, use the built-in iCloud settings instead.",

@@ -1,5 +1,4 @@
 {
-  "auth_methods": null,
     "slug": "tuta",
     "name": "Tuta Mail",
     "domains": [
@@ -12,9 +11,11 @@
     ],
     "mx_patterns": [],
     "client_access": false,
+    "auth_methods": null,
     "notes": [],
     "undocumented": [],
     "sources": [
+        "https://tuta.com/blog/beta-time-is-over-release-notes",
         "https://tuta.com/support/howto"
     ],
     "guide": "https://emails.help/tuta/server-settings",

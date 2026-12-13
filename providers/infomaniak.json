@@ -1,0 +1,44 @@
+{
+    "slug": "infomaniak",
+    "name": "Infomaniak Mail",
+    "domains": [],
+    "mx_patterns": [
+        "infomaniak.ch"
+    ],
+    "client_access": true,
+    "incoming": {
+        "imap": {
+            "host": "mail.infomaniak.com",
+            "port": 993,
+            "security": "ssl",
+            "security_documented": true
+        },
+        "pop3": {
+            "host": "mail.infomaniak.com",
+            "port": 995,
+            "security": "ssl",
+            "security_documented": true
+        }
+    },
+    "outgoing": {
+        "smtp": {
+            "host": "mail.infomaniak.com",
+            "port": 587,
+            "security": "starttls",
+            "security_documented": true
+        }
+    },
+    "username": "Your full mailbox email address",
+    "authentication": "Use the password generated for the email address being configured.",
+    "auth_methods": null,
+    "notes": [
+        "Enter the complete mailbox address in both username fields. Infomaniak also lists POP on 995 with SSL but recommends IMAP for synchronization.",
+        "Infomaniak uses mail.infomaniak.com for both directions. IMAP uses SSL on 993. For SMTP, the recommended port is 587 with STARTTLS. Check the outgoing security selector separately if you can receive but cannot send."
+    ],
+    "undocumented": [],
+    "sources": [
+        "https://www.infomaniak.com/fr/support/faq/2427/service-mail-synchroniser-les-e-mails-sur-vos-equipements-via-un-client-de-messagerie-ou-lapplication-web"
+    ],
+    "guide": "https://emails.help/infomaniak/server-settings",
+    "verified": "2026-12-12"
+}

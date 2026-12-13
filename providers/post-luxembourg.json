@@ -1,0 +1,49 @@
+{
+    "slug": "post-luxembourg",
+    "name": "POST Luxembourg",
+    "domains": [
+        "pt.lu"
+    ],
+    "mx_patterns": [],
+    "client_access": true,
+    "incoming": {
+        "imap": {
+            "host": "imap.pt.lu",
+            "port": 993,
+            "security": "ssl",
+            "security_documented": true
+        },
+        "pop3": {
+            "host": "pop.pt.lu",
+            "port": 995,
+            "security": "ssl",
+            "security_documented": true
+        }
+    },
+    "outgoing": {
+        "smtp": {
+            "host": "smtp.pt.lu",
+            "port": 465,
+            "security": "ssl",
+            "security_documented": true,
+            "alternative": {
+                "port": 587,
+                "security": "starttls"
+            }
+        }
+    },
+    "username": "Your full address, including @pt.lu",
+    "authentication": null,
+    "auth_methods": null,
+    "notes": [
+        "Encryption is required: POST has been switching off unencrypted and unauthenticated connections since 23 January 2024.",
+        "On iOS 17, POST says to use port 587 with STARTTLS for outgoing mail."
+    ],
+    "undocumented": [],
+    "sources": [
+        "https://support.pt.lu/generic-email-client-configuration/",
+        "https://support.pt.lu/email-client-configuration-pt-lu/"
+    ],
+    "guide": "https://emails.help/post-luxembourg/server-settings",
+    "verified": "2026-12-13"
+}

@@ -1,0 +1,44 @@
+{
+    "slug": "freenet-mail",
+    "name": "freenet Mail",
+    "domains": [
+        "freenet.de"
+    ],
+    "mx_patterns": [],
+    "client_access": true,
+    "incoming": {
+        "imap": {
+            "host": "mx.freenet.de",
+            "port": 993,
+            "security": "ssl",
+            "security_documented": true
+        },
+        "pop3": {
+            "host": "mx.freenet.de",
+            "port": 995,
+            "security": "ssl",
+            "security_documented": true
+        }
+    },
+    "outgoing": {
+        "smtp": {
+            "host": "mx.freenet.de",
+            "port": 587,
+            "security": "starttls",
+            "security_documented": true
+        }
+    },
+    "username": "Your full email address, including the domain.",
+    "authentication": "The provider profile specifies password authentication over an encrypted connection. Check your account security settings for any app-password requirement.",
+    "auth_methods": null,
+    "notes": [
+        "The mx prefix looks unusual in a mail app. It is the hostname in freenet’s own client configuration for both receiving and sending.",
+        "Leave the name unchanged. The port tells the server which connection you want. Sending uses STARTTLS on 587, while synchronized incoming mail uses SSL/TLS on 993."
+    ],
+    "undocumented": [],
+    "sources": [
+        "https://autoconfig.freenet.de/mail/config-v1.1.xml"
+    ],
+    "guide": "https://emails.help/freenet-mail/server-settings",
+    "verified": "2026-12-12"
+}

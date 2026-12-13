@@ -1,0 +1,46 @@
+{
+    "slug": "bt-email",
+    "name": "BT Email",
+    "domains": [
+        "btinternet.com",
+        "btopenworld.com"
+    ],
+    "mx_patterns": [],
+    "client_access": true,
+    "incoming": {
+        "imap": {
+            "host": "mail.btinternet.com",
+            "port": 993,
+            "security": "ssl",
+            "security_documented": true
+        },
+        "pop3": {
+            "host": "mail.btinternet.com",
+            "port": 995,
+            "security": "ssl",
+            "security_documented": true
+        }
+    },
+    "outgoing": {
+        "smtp": {
+            "host": "mail.btinternet.com",
+            "port": 465,
+            "security": "ssl",
+            "security_documented": true
+        }
+    },
+    "username": "Your full mailbox email address",
+    "authentication": "Use your BT mailbox password. SMTP requires authentication.",
+    "auth_methods": null,
+    "notes": [
+        "Use SSL on port 465 for outgoing mail. Do not select STARTTLS for this pairing.",
+        "Basic email is web-only. Check your service level before resetting credentials."
+    ],
+    "undocumented": [],
+    "sources": [
+        "https://www.bt.com/help/email/manage-email-account/manual-settings/what-are-the-settings-for-outgoing-and-incoming-bt-email-servers",
+        "https://www.bt.com/help/email/bt-email-products"
+    ],
+    "guide": "https://emails.help/bt-email/server-settings",
+    "verified": "2026-12-12"
+}

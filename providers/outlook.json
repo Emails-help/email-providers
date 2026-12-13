@@ -1,5 +1,4 @@
 {
-  "auth_methods": ["oauth2"],
     "slug": "outlook",
     "name": "Outlook.com",
     "domains": [
@@ -35,6 +34,9 @@
     },
     "username": "Your full email address",
     "authentication": "Your Microsoft account password. Outlook.com requires an app that supports Modern Auth (OAuth2).",
+    "auth_methods": [
+        "oauth2"
+    ],
     "notes": [
         "POP and IMAP access are off by default. Turn them on in Outlook.com under Settings › Mail › Forwarding and IMAP."
     ],
