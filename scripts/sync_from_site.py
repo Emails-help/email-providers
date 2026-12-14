@@ -124,7 +124,16 @@ def main() -> int:
     combined = {key: value for key, value in site.items() if key != "providers"}
     combined["count"] = len(rows)
     combined["providers"] = rows
-    (ROOT / "dist" / "email-providers.json").write_text(dump(combined), encoding="utf-8")
+    dist = ROOT / "dist" / "email-providers.json"
+    if dist.exists() and not (added or changed or removed):
+        # The site stamps a fresh "generated" time on every request. When no
+        # provider changed, keep the old stamp so the weekly run opens no PR.
+        previous = json.loads(dist.read_text(encoding="utf-8"))
+        if previous.get("providers") == rows:
+            for key in ("generated", "generated_at"):
+                if key in previous and key in combined:
+                    combined[key] = previous[key]
+    dist.write_text(dump(combined), encoding="utf-8")
 
     print(f"{len(rows)} providers: {len(added)} added, {len(changed)} changed, {len(removed)} removed.")
     for label, items in (("added", added), ("changed", changed), ("removed", removed)):
