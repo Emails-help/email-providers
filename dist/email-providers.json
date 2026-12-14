@@ -1,6 +1,6 @@
 {
     "version": 1,
-    "generated_at": "2026-12-13T23:05:13+00:00",
+    "generated_at": "2026-12-14T10:25:42+00:00",
     "source": "https://emails.help",
     "about": "Email server settings, each value taken from the provider's own documentation. A null with a note in \"undocumented\" means the provider does not state that value, not that it is unknown.",
     "licence": "CC BY 4.0",
