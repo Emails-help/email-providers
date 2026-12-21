@@ -28,7 +28,11 @@
             "host": "smtp.gmail.com",
             "port": 587,
             "security": "starttls",
-            "security_documented": true
+            "security_documented": true,
+            "alternative": {
+                "port": 465,
+                "security": "ssl"
+            }
         }
     },
     "username": "Your full email address",

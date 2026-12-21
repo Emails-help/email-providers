@@ -29,18 +29,20 @@
         }
     },
     "username": "Your full email address",
-    "authentication": "Your work or school account password. Turn on “My outgoing server requires authentication” and leave Secure Password Authentication off.",
+    "authentication": "Sign in with your work or school account in an app that supports Microsoft’s modern sign-in (OAuth 2.0). Exchange Online no longer accepts a plain password for IMAP or POP. Sending with a password (SMTP AUTH) works only where your administrator allows it, and Microsoft is retiring it.",
     "auth_methods": [
-        "password"
+        "oauth2"
     ],
     "notes": [
         "Your organisation’s administrator can turn POP, IMAP or SMTP off for your mailbox. If these settings don’t work, ask them first.",
-        "Accounts operated by 21Vianet (China) use different servers."
+        "Accounts operated by 21Vianet (China) use different servers.",
+        "Microsoft has turned off password (Basic) sign-in for IMAP and POP in all Exchange Online tenants, and it cannot be turned back on. An app that only asks for a password will not connect."
     ],
     "undocumented": [],
     "sources": [
-        "https://support.microsoft.com/en-us/topic/775748a1-0075-40fd-b630-1d2a84be081a"
+        "https://support.microsoft.com/en-us/topic/775748a1-0075-40fd-b630-1d2a84be081a",
+        "https://learn.microsoft.com/en-us/exchange/clients-and-mobile-in-exchange-online/deprecation-of-basic-authentication-exchange-online"
     ],
     "guide": "https://emails.help/microsoft-365/smtp-settings",
-    "verified": "2026-10-23"
+    "verified": "2026-12-16"
 }

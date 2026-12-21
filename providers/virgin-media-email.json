@@ -32,17 +32,22 @@
         }
     },
     "username": "Your full mailbox email address",
-    "authentication": "Use the separate Virgin Media Mail app password.",
-    "auth_methods": null,
+    "authentication": "Your Virgin Media Mail app password, created for third-party email apps — not your My Virgin Media password.",
+    "auth_methods": [
+        "app-password"
+    ],
     "notes": [
         "After generating a replacement app password, update every connected app.",
-        "Confirm your current service before configuring the account. These settings describe Virgin Media Mail."
+        "Confirm your current service before configuring the account. These settings describe Virgin Media Mail.",
+        "Virgin Media is moving its email service to Junara. If you have had a letter or email about the move, follow its instructions before the date it gives you; a mailbox that misses its date can stop working in email apps even with the right settings."
     ],
     "undocumented": [],
     "sources": [
         "https://www.virginmedia.com/help/virgin-media-mail-email-settings",
-        "https://www.virginmedia.com/help/email-1/email-service-change"
+        "https://www.virginmedia.com/help/email-1/email-service-change",
+        "https://www.virginmedia.com/help/email",
+        "https://www.virginmedia.com/help/virgin-media-mail-my-email-account-is-locked"
     ],
     "guide": "https://emails.help/virgin-media-email/server-settings",
-    "verified": "2026-12-12"
+    "verified": "2026-12-16"
 }

@@ -58,7 +58,7 @@ Dataset version: 1
 - `tuta`: client_access is not true; username is missing or not in the exact mapping; auth_methods is missing, null or invalid; no eligible incoming server; no eligible outgoing server.
 - `ukr-net`: username is missing or not in the exact mapping; auth_methods is missing, null or invalid.
 - `virgilio-mail`: username is missing or not in the exact mapping; auth_methods is missing, null or invalid.
-- `virgin-media-email`: username is missing or not in the exact mapping; auth_methods is missing, null or invalid.
+- `virgin-media-email`: username is missing or not in the exact mapping.
 - `vivaldi-mail`: username is missing or not in the exact mapping; auth_methods is missing, null or invalid.
 - `windstream` smtp alternative: security undocumented; security None unsupported.
 - `yahoo` smtp alternative: security undocumented; security None unsupported.
