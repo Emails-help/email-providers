@@ -41,12 +41,13 @@
     ],
     "notes": [
         "Don’t turn on Secure Password Authentication (SPA) — it isn’t needed with SSL/TLS and won’t work.",
-        "If your network blocks these ports, Fastmail offers proxy servers (imaps-proxy, pops-proxy, smtps-proxy.fastmail.com)."
+        "If your network blocks these ports, Fastmail offers proxy servers (imaps-proxy, pops-proxy, smtps-proxy.fastmail.com).",
+        "Basic plans include no IMAP, POP or SMTP access and cannot create app passwords; use Fastmail on the web or in the Fastmail app."
     ],
     "undocumented": [],
     "sources": [
         "https://fastmail.help/hc/en-us/articles/1500000278342"
     ],
     "guide": "https://emails.help/fastmail/server-settings",
-    "verified": "2026-10-23"
+    "verified": "2026-12-16"
 }

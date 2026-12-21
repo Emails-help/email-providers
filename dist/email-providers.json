@@ -1,9 +1,13 @@
 {
     "version": 1,
-    "generated_at": "2026-12-13T23:05:13+00:00",
+    "generated_at": "2026-12-21T11:24:03+00:00",
     "source": "https://emails.help",
     "about": "Email server settings, each value taken from the provider's own documentation. A null with a note in \"undocumented\" means the provider does not state that value, not that it is unknown.",
     "licence": "CC BY 4.0",
+    "dates": {
+        "generated_at": "When this file was built. Not a verification date.",
+        "verified": "Per provider: the day its settings were last checked against the provider's own pages (settings_verified_at)."
+    },
     "count": 75,
     "providers": [
         {
@@ -684,14 +688,15 @@
             ],
             "notes": [
                 "Don’t turn on Secure Password Authentication (SPA) — it isn’t needed with SSL/TLS and won’t work.",
-                "If your network blocks these ports, Fastmail offers proxy servers (imaps-proxy, pops-proxy, smtps-proxy.fastmail.com)."
+                "If your network blocks these ports, Fastmail offers proxy servers (imaps-proxy, pops-proxy, smtps-proxy.fastmail.com).",
+                "Basic plans include no IMAP, POP or SMTP access and cannot create app passwords; use Fastmail on the web or in the Fastmail app."
             ],
             "undocumented": [],
             "sources": [
                 "https://fastmail.help/hc/en-us/articles/1500000278342"
             ],
             "guide": "https://emails.help/fastmail/server-settings",
-            "verified": "2026-10-23"
+            "verified": "2026-12-16"
         },
         {
             "slug": "free-fr",
@@ -895,7 +900,11 @@
                     "host": "smtp.gmail.com",
                     "port": 587,
                     "security": "starttls",
-                    "security_documented": true
+                    "security_documented": true,
+                    "alternative": {
+                        "port": 465,
+                        "security": "ssl"
+                    }
                 }
             },
             "username": "Your full email address",
@@ -1519,9 +1528,10 @@
                 }
             },
             "username": "Your full email address",
-            "authentication": "Use your regular mail.com password. Application-specific password support is not confirmed by the cited troubleshooting page.",
+            "authentication": "Your mail.com password. With two-factor authentication on, use an application-specific password instead.",
             "auth_methods": [
-                "password"
+                "password",
+                "app-password"
             ],
             "notes": [
                 "POP3, IMAP and SMTP are mail.com Premium features only — free accounts use the website or the mail.com Mail app.",
@@ -1531,10 +1541,11 @@
             "undocumented": [],
             "sources": [
                 "https://support.mail.com/pop-imap/toggle.html",
-                "https://support.mail.com/pop-imap/setup-emailprogram-fails.html"
+                "https://support.mail.com/pop-imap/setup-emailprogram-fails.html",
+                "https://support.mail.com/security/2fa/application-specific-passwords.html"
             ],
             "guide": "https://emails.help/mail-com/server-settings",
-            "verified": "2026-12-13"
+            "verified": "2026-12-16"
         },
         {
             "slug": "mail-de",
@@ -1748,20 +1759,22 @@
                 }
             },
             "username": "Your full email address",
-            "authentication": "Your work or school account password. Turn on “My outgoing server requires authentication” and leave Secure Password Authentication off.",
+            "authentication": "Sign in with your work or school account in an app that supports Microsoft’s modern sign-in (OAuth 2.0). Exchange Online no longer accepts a plain password for IMAP or POP. Sending with a password (SMTP AUTH) works only where your administrator allows it, and Microsoft is retiring it.",
             "auth_methods": [
-                "password"
+                "oauth2"
             ],
             "notes": [
                 "Your organisation’s administrator can turn POP, IMAP or SMTP off for your mailbox. If these settings don’t work, ask them first.",
-                "Accounts operated by 21Vianet (China) use different servers."
+                "Accounts operated by 21Vianet (China) use different servers.",
+                "Microsoft has turned off password (Basic) sign-in for IMAP and POP in all Exchange Online tenants, and it cannot be turned back on. An app that only asks for a password will not connect."
             ],
             "undocumented": [],
             "sources": [
-                "https://support.microsoft.com/en-us/topic/775748a1-0075-40fd-b630-1d2a84be081a"
+                "https://support.microsoft.com/en-us/topic/775748a1-0075-40fd-b630-1d2a84be081a",
+                "https://learn.microsoft.com/en-us/exchange/clients-and-mobile-in-exchange-online/deprecation-of-basic-authentication-exchange-online"
             ],
             "guide": "https://emails.help/microsoft-365/smtp-settings",
-            "verified": "2026-10-23"
+            "verified": "2026-12-16"
         },
         {
             "slug": "migadu",
@@ -2026,7 +2039,7 @@
                 }
             },
             "username": "Your full email address",
-            "authentication": "Your Microsoft account password. Outlook.com requires an app that supports Modern Auth (OAuth2).",
+            "authentication": "Choose Sign in with Microsoft. Your email app must support OAuth2. A password-only setup will not work.",
             "auth_methods": [
                 "oauth2"
             ],
@@ -2038,7 +2051,7 @@
                 "https://support.microsoft.com/en-us/outlook/pop-imap-and-smtp-settings-for-outlook-com"
             ],
             "guide": "https://emails.help/outlook/server-settings",
-            "verified": "2026-10-23"
+            "verified": "2026-12-18"
         },
         {
             "slug": "post-luxembourg",
@@ -2154,10 +2167,11 @@
             "notes": [],
             "undocumented": [],
             "sources": [
-                "https://proton.me/support/imap-smtp-and-pop3-setup"
+                "https://proton.me/support/imap-smtp-and-pop3-setup",
+                "https://proton.me/support/smtp-submission"
             ],
             "guide": "https://emails.help/proton-mail/server-settings",
-            "verified": "2026-10-23"
+            "verified": "2026-12-16"
         },
         {
             "slug": "purelymail",
@@ -3072,19 +3086,24 @@
                 }
             },
             "username": "Your full mailbox email address",
-            "authentication": "Use the separate Virgin Media Mail app password.",
-            "auth_methods": null,
+            "authentication": "Your Virgin Media Mail app password, created for third-party email apps — not your My Virgin Media password.",
+            "auth_methods": [
+                "app-password"
+            ],
             "notes": [
                 "After generating a replacement app password, update every connected app.",
-                "Confirm your current service before configuring the account. These settings describe Virgin Media Mail."
+                "Confirm your current service before configuring the account. These settings describe Virgin Media Mail.",
+                "Virgin Media is moving its email service to Junara. If you have had a letter or email about the move, follow its instructions before the date it gives you; a mailbox that misses its date can stop working in email apps even with the right settings."
             ],
             "undocumented": [],
             "sources": [
                 "https://www.virginmedia.com/help/virgin-media-mail-email-settings",
-                "https://www.virginmedia.com/help/email-1/email-service-change"
+                "https://www.virginmedia.com/help/email-1/email-service-change",
+                "https://www.virginmedia.com/help/email",
+                "https://www.virginmedia.com/help/virgin-media-mail-my-email-account-is-locked"
             ],
             "guide": "https://emails.help/virgin-media-email/server-settings",
-            "verified": "2026-12-12"
+            "verified": "2026-12-16"
         },
         {
             "slug": "vivaldi-mail",
