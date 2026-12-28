@@ -25,7 +25,11 @@
             "host": "smtp.vivaldi.net",
             "port": 465,
             "security": "ssl",
-            "security_documented": true
+            "security_documented": true,
+            "alternative": {
+                "port": 587,
+                "security": "starttls"
+            }
         }
     },
     "username": "For the manual profile use the part before @vivaldi.net.",
@@ -41,5 +45,5 @@
         "https://help.vivaldi.com/services/webmail/setting-up-vivaldi-mail-in-a-mail-client/"
     ],
     "guide": "https://emails.help/vivaldi-mail/server-settings",
-    "verified": "2026-12-12"
+    "verified": "2026-12-21"
 }

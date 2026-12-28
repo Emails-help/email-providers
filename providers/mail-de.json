@@ -25,7 +25,11 @@
             "host": "smtp.mail.de",
             "port": 465,
             "security": "ssl",
-            "security_documented": true
+            "security_documented": true,
+            "alternative": {
+                "port": 587,
+                "security": "starttls"
+            }
         }
     },
     "username": "Your full email address, including the domain.",
@@ -41,5 +45,5 @@
         "https://mail.de/de/hilfe/nachrichten/externe_e-mail_clients/pop3-imap-smtp_einstellungen"
     ],
     "guide": "https://emails.help/mail-de/server-settings",
-    "verified": "2026-12-12"
+    "verified": "2026-12-21"
 }

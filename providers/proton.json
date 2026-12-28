@@ -13,8 +13,9 @@
     "notes": [],
     "undocumented": [],
     "sources": [
-        "https://proton.me/support/imap-smtp-and-pop3-setup"
+        "https://proton.me/support/imap-smtp-and-pop3-setup",
+        "https://proton.me/support/smtp-submission"
     ],
     "guide": "https://emails.help/proton-mail/server-settings",
-    "verified": "2026-10-23"
+    "verified": "2026-12-16"
 }

@@ -23,15 +23,20 @@
         }
     },
     "username": "Your full email address, including the domain.",
-    "authentication": "The provider profile specifies password authentication over an encrypted connection. Check your account security settings for any app-password requirement.",
-    "auth_methods": null,
+    "authentication": "Your Libero account password. If Password Sicura (two-step login) is on, generate the 16-character app password and use that instead.",
+    "auth_methods": [
+        "password",
+        "app-password"
+    ],
     "notes": [
         "Libero’s IMAP hostname starts with imapmail, all one word. It is easy to miss the second half when entering the name on a phone.",
         "No. The published outgoing server is smtp.libero.it. Keep the complete Libero address as the username in both places and verify that the app retained the separate outgoing name."
     ],
     "undocumented": [],
     "sources": [
-        "https://autoconfig.libero.it/mail/config-v1.1.xml"
+        "https://autoconfig.libero.it/mail/config-v1.1.xml",
+        "https://aiuto.libero.it/articolo/mail/verifica-la-configurazione-di-libero-mail-su-iphone-ipad/",
+        "https://aiuto.libero.it/articolo/tutorial/password-specifica-per-app/"
     ],
     "guide": "https://emails.help/libero-mail/server-settings",
     "verified": "2026-12-12"

@@ -19,20 +19,28 @@
             "host": "smtp.startmail.com",
             "port": 465,
             "security": "ssl",
-            "security_documented": true
+            "security_documented": true,
+            "alternative": {
+                "port": 587,
+                "security": "starttls"
+            }
         }
     },
     "username": "Your full email address, including the domain.",
-    "authentication": "The provider profile specifies password authentication over an encrypted connection. Check your account security settings for any app-password requirement.",
-    "auth_methods": null,
+    "authentication": "Use a password generated in StartMail under Settings > Trusted devices/IMAP. Your normal StartMail login password will not work in a mail app.",
+    "auth_methods": [
+        "app-password"
+    ],
     "notes": [
-        "If your app offers only STARTTLS, open manual setup. StartMail uses SSL/TLS from the start on port 465.",
-        "Keep imap.startmail.com and smtp.startmail.com as the two hostnames. The account address goes in the username field. Confirm the sign-in address and device credential in StartMail before adding a sending alias."
+        "Keep imap.startmail.com and smtp.startmail.com as the two hostnames. The account address goes in the username field. Confirm the sign-in address and device credential in StartMail before adding a sending alias.",
+        "For outgoing mail, use port 465 with SSL/TLS. If your app offers only STARTTLS, use port 587."
     ],
     "undocumented": [],
     "sources": [
-        "https://autoconfig.startmail.com/mail/config-v1.1.xml"
+        "https://autoconfig.startmail.com/mail/config-v1.1.xml",
+        "https://support.startmail.com/hc/en-us/articles/360006596718-Server-addresses",
+        "https://support.startmail.com/hc/en-us/articles/360006536217-Configure-a-trusted-device-IMAP-password"
     ],
     "guide": "https://emails.help/startmail/server-settings",
-    "verified": "2026-12-12"
+    "verified": "2026-12-22"
 }

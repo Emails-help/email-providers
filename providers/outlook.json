@@ -33,7 +33,7 @@
         }
     },
     "username": "Your full email address",
-    "authentication": "Your Microsoft account password. Outlook.com requires an app that supports Modern Auth (OAuth2).",
+    "authentication": "Choose Sign in with Microsoft. Your email app must support OAuth2. A password-only setup will not work.",
     "auth_methods": [
         "oauth2"
     ],
@@ -45,5 +45,5 @@
         "https://support.microsoft.com/en-us/outlook/pop-imap-and-smtp-settings-for-outlook-com"
     ],
     "guide": "https://emails.help/outlook/server-settings",
-    "verified": "2026-10-23"
+    "verified": "2026-12-18"
 }

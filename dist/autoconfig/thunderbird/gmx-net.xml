@@ -3,6 +3,9 @@
   <!-- Emails.help dataset version 1 -->
   <emailProvider id="gmx.net">
     <domain>gmx.net</domain>
+    <domain>gmx.de</domain>
+    <domain>gmx.at</domain>
+    <domain>gmx.ch</domain>
     <displayName>GMX (gmx.net)</displayName>
     <displayShortName>GMX (gmx.net)</displayShortName>
     <incomingServer type="imap">

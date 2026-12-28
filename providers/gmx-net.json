@@ -2,7 +2,10 @@
     "slug": "gmx-net",
     "name": "GMX (gmx.net)",
     "domains": [
-        "gmx.net"
+        "gmx.net",
+        "gmx.de",
+        "gmx.at",
+        "gmx.ch"
     ],
     "mx_patterns": [],
     "client_access": true,
@@ -39,8 +42,9 @@
     "sources": [
         "https://hilfe.gmx.net/pop-imap/imap/imap-serverdaten.html",
         "https://hilfe.gmx.net/pop-imap/kein-empfang-mailprogramm.html",
-        "https://hilfe.gmx.net/sicherheit/gehackt/account-absichern.html"
+        "https://hilfe.gmx.net/sicherheit/gehackt/account-absichern.html",
+        "https://hilfe.gmx.net/mailcheck/chrome/berechtigungen.html"
     ],
     "guide": null,
-    "verified": "2026-10-23"
+    "verified": "2026-12-22"
 }
