@@ -75,6 +75,18 @@
   "microsoft-365": [],
   "migadu": [],
   "namecheap-private-email": [],
+  "netease-126": [
+    "thunderbird/netease-126.xml",
+    "apple/netease-126.mobileconfig"
+  ],
+  "netease-163": [
+    "thunderbird/netease-163.xml",
+    "apple/netease-163.mobileconfig"
+  ],
+  "netease-yeah": [
+    "thunderbird/netease-yeah.xml",
+    "apple/netease-yeah.mobileconfig"
+  ],
   "netzero": [],
   "optimum": [
     "thunderbird/optimum.xml",
@@ -88,6 +100,7 @@
   "posteo": [],
   "proton": [],
   "purelymail": [],
+  "qq-mail": [],
   "runbox": [],
   "seznam": [],
   "sfr-mail": [],

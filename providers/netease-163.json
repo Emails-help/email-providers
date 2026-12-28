@@ -1,0 +1,51 @@
+{
+    "slug": "netease-163",
+    "name": "NetEase Mail (163.com)",
+    "domains": [
+        "163.com"
+    ],
+    "mx_patterns": [],
+    "client_access": true,
+    "incoming": {
+        "imap": {
+            "host": "imap.163.com",
+            "port": 993,
+            "security": "ssl",
+            "security_documented": true
+        },
+        "pop3": {
+            "host": "pop.163.com",
+            "port": 995,
+            "security": "ssl",
+            "security_documented": true
+        }
+    },
+    "outgoing": {
+        "smtp": {
+            "host": "smtp.163.com",
+            "port": 465,
+            "security": "ssl",
+            "security_documented": true,
+            "alternative": {
+                "port": 994,
+                "security": "ssl"
+            }
+        }
+    },
+    "username": "Your full email address",
+    "authentication": "A client authorization code, shown once when you turn on IMAP/SMTP. Use it instead of your web password.",
+    "auth_methods": [
+        "app-password"
+    ],
+    "notes": [
+        "IMAP/SMTP is off by default. Turn it on under Settings › POP3/SMTP/IMAP; NetEase may ask you to verify by text message.",
+        "The authorization code is shown only once. Add a new code for each extra app."
+    ],
+    "undocumented": [],
+    "sources": [
+        "https://help.mail.163.com/faqDetail.do?code=d7a5dc8471cd0c0e8b4b8f4f8e49998b374173cfe9171305fa1ce630d7f67ac2a5feb28b66796d3b",
+        "https://help.mail.163.com/faqDetail.do?code=d7a5dc8471cd0c0e8b4b8f4f8e49998b374173cfe9171305fa1ce630d7f67ac22b85ac2e7c90cd63"
+    ],
+    "guide": null,
+    "verified": "2026-12-22"
+}

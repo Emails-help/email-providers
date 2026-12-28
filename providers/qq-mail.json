@@ -1,0 +1,57 @@
+{
+    "slug": "qq-mail",
+    "name": "QQ Mail",
+    "domains": [
+        "qq.com",
+        "vip.qq.com",
+        "foxmail.com"
+    ],
+    "mx_patterns": [],
+    "client_access": true,
+    "incoming": {
+        "imap": {
+            "host": "imap.qq.com",
+            "port": 993,
+            "security": "ssl",
+            "security_documented": true
+        },
+        "pop3": {
+            "host": "pop.qq.com",
+            "port": 995,
+            "security": "ssl",
+            "security_documented": true
+        }
+    },
+    "outgoing": {
+        "smtp": {
+            "host": "smtp.qq.com",
+            "port": 465,
+            "security": "ssl",
+            "security_documented": true,
+            "alternative": {
+                "port": 587,
+                "security": null
+            }
+        }
+    },
+    "username": "Your full QQ Mail address",
+    "authentication": "An authorization code generated in QQ Mail, not your QQ password. Changing your QQ password makes the code expire.",
+    "auth_methods": [
+        "app-password"
+    ],
+    "notes": [
+        "POP3, IMAP and SMTP are off by default. Turn on the IMAP/SMTP service in QQ Mail's account settings, then generate an authorization code.",
+        "@vip.qq.com and @foxmail.com addresses are extra names for the same QQ mailbox and use the same servers."
+    ],
+    "undocumented": [
+        "smtp_alt_security"
+    ],
+    "sources": [
+        "https://wx.mail.qq.com/list/readtemplate?name=app_intro.html#/agreement/authorizationCode",
+        "https://service.mail.qq.com/detail/0/141",
+        "https://service.mail.qq.com/detail/0/318",
+        "https://service.mail.qq.com/detail/0/360"
+    ],
+    "guide": null,
+    "verified": "2026-12-22"
+}

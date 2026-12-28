@@ -36,7 +36,11 @@
             "host": "smtp.mail.att.net",
             "port": 465,
             "security": "ssl",
-            "security_documented": true
+            "security_documented": true,
+            "alternative": {
+                "port": 587,
+                "security": null
+            }
         }
     },
     "username": "Your full email address",
@@ -55,5 +59,5 @@
         "https://www.att.com/support/article/email-support/KM1240308/"
     ],
     "guide": "https://emails.help/att-mail/server-settings",
-    "verified": "2026-10-29"
+    "verified": "2026-12-21"
 }

@@ -32,20 +32,27 @@
             "host": "mail.eclipso.de",
             "port": 465,
             "security": "ssl",
-            "security_documented": true
+            "security_documented": true,
+            "alternative": {
+                "port": 587,
+                "security": "starttls"
+            }
         }
     },
     "username": "Your full email address, including the domain.",
-    "authentication": "The provider profile specifies password authentication over an encrypted connection. Check your account security settings for any app-password requirement.",
-    "auth_methods": null,
+    "authentication": "Your eclipso password. First turn on access for email clients in webmail under Settings > POP3/IMAP/SMTP; it is off by default.",
+    "auth_methods": [
+        "password"
+    ],
     "notes": [
         "The provider lists mail.eclipso.de for several regional addresses. Keep the address ending you registered with, even if your mailbox has an .at or .ch suffix.",
         "Yes. eclipso lists one name for both directions. Match 993 with SSL/TLS for IMAP and 465 with SSL/TLS for SMTP. If the app selects STARTTLS for sending, the matching outgoing port is 587."
     ],
     "undocumented": [],
     "sources": [
-        "https://autoconfig.eclipso.de/mail/config-v1.1.xml"
+        "https://autoconfig.eclipso.de/mail/config-v1.1.xml",
+        "https://www.eclipso.de/faq/settings-and-tools/setting-up-email-programs-and-apps-activating-pop3--imap--smtp-access"
     ],
     "guide": "https://emails.help/eclipso/server-settings",
-    "verified": "2026-12-12"
+    "verified": "2026-12-21"
 }

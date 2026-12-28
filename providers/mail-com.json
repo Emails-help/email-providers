@@ -35,20 +35,21 @@
         }
     },
     "username": "Your full email address",
-    "authentication": "Use your regular mail.com password. Application-specific password support is not confirmed by the cited troubleshooting page.",
+    "authentication": "Your mail.com password. For an external email program you can instead create an application-specific password under Security Options and enter it in place of your regular password.",
     "auth_methods": [
-        "password"
+        "password",
+        "app-password"
     ],
     "notes": [
         "POP3, IMAP and SMTP are mail.com Premium features only — free accounts use the website or the mail.com Mail app.",
-        "Access is switched off by default: Email › Settings › POP3 & IMAP › “Enable access to this account via POP3 and IMAP”. mail.com turns it off again after long non-use.",
-        "Application-specific password support needs a separate first-party source before it can be added to auth_methods."
+        "Access is switched off by default: Email › Settings › POP3 & IMAP › “Enable access to this account via POP3 and IMAP”. mail.com turns it off again after long non-use."
     ],
     "undocumented": [],
     "sources": [
         "https://support.mail.com/pop-imap/toggle.html",
-        "https://support.mail.com/pop-imap/setup-emailprogram-fails.html"
+        "https://support.mail.com/pop-imap/setup-emailprogram-fails.html",
+        "https://support.mail.com/security/2fa/application-specific-passwords.html"
     ],
     "guide": "https://emails.help/mail-com/server-settings",
-    "verified": "2026-12-13"
+    "verified": "2026-12-21"
 }

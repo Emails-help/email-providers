@@ -25,7 +25,11 @@
             "host": "smtp.hostinger.com",
             "port": 465,
             "security": "ssl",
-            "security_documented": true
+            "security_documented": true,
+            "alternative": {
+                "port": 587,
+                "security": "starttls"
+            }
         }
     },
     "username": "Your full mailbox email address",
