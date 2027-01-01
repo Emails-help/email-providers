@@ -4,7 +4,7 @@
     "source": "https://emails.help",
     "about": "Email server settings, each value taken from the provider's own documentation. A null with a note in \"undocumented\" means the provider does not state that value, not that it is unknown.",
     "licence": "CC BY 4.0",
-    "count": 75,
+    "count": 76,
     "providers": [
         {
             "slug": "aol",
@@ -730,6 +730,49 @@
             ],
             "guide": "https://emails.help/free-fr/server-settings",
             "verified": "2026-12-12"
+        },
+        {
+            "slug": "freemail",
+            "name": "Free Custom Domain Email",
+            "domains": [],
+            "mx_patterns": [
+                "mail.freecustomdomain.email"
+            ],
+            "client_access": true,
+            "incoming": {
+                "imap": {
+                    "host": "mail.freecustomdomain.email",
+                    "port": 993,
+                    "security": "ssl",
+                    "security_documented": true
+                }
+            },
+            "outgoing": {
+                "smtp": {
+                    "host": "mail.freecustomdomain.email",
+                    "port": 465,
+                    "security": "ssl",
+                    "security_documented": true,
+                    "alternative": {
+                        "port": 587,
+                        "security": "starttls"
+                    }
+                }
+            },
+            "username": "Your full email address",
+            "authentication": "Create a mail app password in the Freemail dashboard and use it for both connections. Enable authentication for the outgoing server.",
+            "auth_methods": [
+                "app-password"
+            ],
+            "notes": [
+                "Freemail hosts mailboxes for domains customers already own. Use the default server names shown here, or the server name shown in your mailbox’s setup screen."
+            ],
+            "undocumented": [],
+            "sources": [
+                "https://gist.github.com/mbraun22/a731c8255b86822cbb1071f9d411be5a"
+            ],
+            "guide": "https://gist.github.com/mbraun22/a731c8255b86822cbb1071f9d411be5a",
+            "verified": "2027-01-01"
         },
         {
             "slug": "freenet-mail",
