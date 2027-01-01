@@ -12,6 +12,7 @@ Dataset version: 1
 - `email-it`: auth_methods is missing, null or invalid.
 - `ewe-mail`: username is missing or not in the exact mapping; auth_methods is missing, null or invalid.
 - `free-fr`: username is missing or not in the exact mapping; auth_methods is missing, null or invalid.
+- `freemail`: no fixed domains.
 - `freenet-mail`: username is missing or not in the exact mapping; auth_methods is missing, null or invalid.
 - `frontier`: auth_methods is missing, null or invalid.
 - `gandi-mail`: no fixed domains; username is missing or not in the exact mapping; auth_methods is missing, null or invalid.
